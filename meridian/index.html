@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Meridian | Ash Mohaghegh</title>
+<meta name="description" content="Meridian, a project by Ash Mohaghegh: an interactive model of a fictional city in four technological states.">
+<meta name="author" content="Ash Mohaghegh">
+<meta property="og:title" content="Meridian | Ash Mohaghegh">
+<meta property="og:description" content="An interactive model of a fictional city in four technological states.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0712">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0712'/%3E%3Cpath d='M9 27h14M10 22h12M11 17h10M12 12h8M13 7h6' stroke='%23b48cff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<div id="stage"></div>
+<p id="loading" role="status">Loading the city</p>
+<header><a href="../index.html">Ash Mohaghegh</a><nav aria-label="Main"><a href="../research.html">Research</a><a href="../cv.html">CV</a><a href="./" aria-current="page">Meridian</a></nav></header>
+<main>
+  <div class="title">
+    <h1>Meridian</h1>
+    <p class="by">A project by Ash Mohaghegh</p>
+  </div>
+  <div class="bar">
+    <div id="stages" role="group" aria-label="State of the city"></div>
+    <p id="occupied" aria-live="polite"></p>
+  </div>
+  <details>
+    <summary>About and settings</summary>
+    <div class="sheet">
+      <p>A fictional city of 1,636 buildings in four technological states, made for <a href="../research.html#phantom-cities">Phantom Cities</a>. The buildings never change. What changes is how many people still need them.</p>
+      <p>Drag to turn, scroll or pinch to zoom, and select a building for its figures. Figures marked scenario are assumptions, not forecasts.</p>
+      <label>Scenario <select id="scenario"></select></label>
+      <label>Colour by <select id="colourby">
+        <option value="occupancy">Occupancy</option>
+        <option value="typology">Urban fabric</option>
+        <option value="era">Growth era</option>
+        <option value="regime">Governance regime</option>
+      </select></label>
+      <ul id="legend"></ul>
+      <label>Show the infrastructure buildings <input type="checkbox" id="showplant" checked></label>
+      <div id="ledger"></div>
+    </div>
+  </details>
+  <aside hidden><button id="close" aria-label="Close building details">Close</button><div id="inspector"></div></aside>
+</main>
+<script src="three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
