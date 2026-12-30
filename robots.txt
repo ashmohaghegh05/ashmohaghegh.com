@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ashmohaghegh.com/sitemap.xml
